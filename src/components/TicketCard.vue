@@ -9,7 +9,7 @@
     </button>
 
     <div class="card-header">
-      <h3>{{ ticket.name }}</h3>
+      <h3>{{ ticket.name }}</h3> 
 
       <div class="price">
         <span class="currency">R</span>
